@@ -4,6 +4,20 @@
 
 ## User personas
 
+### Kent Page
+
+<p>A retired mechanic in his 60s received a lovely plant as a gift. Wanting to ensure he took good care of it, he went online for information. After hours of searching, he felt a bit more confident, but a few days later, the leaves turned yellow, and he noticed black spots. Now, he needs expert advice and doesn't want to waste time on rumors.
+</p>
+
+### Alex Wayne
+
+<p>A young social worker noticed his elderly neighbors had an empty backyard, and they didn't know much about plants. Taking charge, Alex is now looking for a single source where he can find an affordable, easy-to-maintain, and friendly tree to be delivered to his elderly neighbors.
+</p>
+
+### John Scott
+
+<p>A business tycoon with vast land aims to contribute to the environment by planting a significant number of various trees. However, he faces the challenge of identifying the types of trees available in his area in large quantities at a reasonable price. His idea is to find a single, trustworthy source that can provide the trees, take care of them, and contribute to society overall.</p>
+
 ## Need statements
 
 <p>A retired mechanic needs a way to access expert advice on plant care so that he can address issues like yellow leaves and black spots without wasting time on unreliable information.</p>
