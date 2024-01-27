@@ -2,6 +2,10 @@
 
 ## Business goals
 
+* Increasing Sales and Services, the website with easy navigation, improve product visibility, and boost digital sales and enhance service engagement.
+* Environmental Awareness and Variety Promotion, Raise awareness about the environment and showcase a diverse range of global plants & trees through simple and engaging content.
+* Biodiversity Preservation and Conservation, Actively contribute to the preservation of plant species, especially indigenous and endangered varieties.
+
 ## User personas
 
 ### Kent Page
