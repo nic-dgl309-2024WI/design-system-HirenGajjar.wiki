@@ -41,9 +41,12 @@
 ### Universal content
 
 1. Header
+
 * Logo
 * Navigation Links
+
 2. Footer
+
 * Navigation Links
 * Call To Actions
 * Links To Important Sections
@@ -56,9 +59,18 @@
 
 ### Home Page
 
+* Hero Section With Image And Heading
+* Products Section With Call To Action Redirects To Products Page
+* Services Section With Call To Action Redirects To Services Page
+* Resource Section With Call To Action Redirects To Resources Page
+* #Expert'sAdvice Call To Action Redirects To #AskAnExpert Page
+* Call To Action To Redirect To Blog Page
+* Testimonials
+
 ### Products Page
 
 * Section For Each Type Of Product Category and Sub-Categories
+* Section Call To Action Redirects To Privacy Policy Page
 
 ### Services Page
 
@@ -66,6 +78,7 @@
 * Business-to-Business
 * Gift Certificates
 * Customer Support
+* Section Call To Action Redirects To Privacy Policy Pages
 
 ### Resources Page 
 
