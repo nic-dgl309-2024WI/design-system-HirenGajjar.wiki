@@ -54,4 +54,22 @@
 * Email Address
 * Working Hours
 
-###
+### Home Page
+
+### Products Page
+
+### Services Page
+
+### Resources Page 
+
+### #AskAnExpert Page 
+
+### Blog Page
+
+### Testimonial Page
+
+### Know Us Page
+
+### Reach Us Page
+
+### Gallery Page
