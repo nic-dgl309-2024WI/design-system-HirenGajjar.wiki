@@ -58,18 +58,58 @@
 
 ### Products Page
 
+* Section For Each Type Of Product Category and Sub-Categories
+
 ### Services Page
+
+* Delivery Service
+* Business-to-Business
+* Gift Certificates
+* Customer Support
 
 ### Resources Page 
 
+* Section containing Information In the form of images, Videos And Text
+* FAQs
+
 ### #AskAnExpert Page 
+
+* List of Experts
+* Book an Appointment Form
 
 ### Blog Page
 
+* Articles
+* News
+* Updates
+
 ### Testimonial Page
+
+* Reviews
+* Testimonials
+* Awards and Achievements
+* Call to Action: #ShareYourStory on Social Media Platforms
+* Feedback Form
 
 ### Know Us Page
 
+* History
+* Team
+* Mission and Vision
+
 ### Reach Us Page
 
+* Address, Map, Email Address
+* Contact Form
+* Social Media Links
+
 ### Gallery Page
+
+* Images
+
+### Privacy Policy Page
+
+* Terms of Services
+* Returns
+* Refunds
+* Exchanges
