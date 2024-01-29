@@ -32,8 +32,26 @@
 
 ## Call to actions
 
+* Increase Sales and Services: Grow Your Own!
+* Environment Awareness and Variety Promotion: Explore Green!
+* Biodiversity Preservation and Conservation: Preserve Life!
+
 ## Content outline
 
 ### Universal content
+
+1. Header
+* Logo
+* Navigation Links
+2. Footer
+* Navigation Links
+* Call To Actions
+* Links To Important Sections
+* Social Media Links
+* Newsletter Subscription 
+* Address
+* Contact Number
+* Email Address
+* Working Hours
 
 ###
