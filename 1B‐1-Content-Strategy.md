@@ -56,6 +56,7 @@
 * Contact Number
 * Email Address
 * Working Hours
+* Find Us On Map CTA
 
 ### Home Page
 
