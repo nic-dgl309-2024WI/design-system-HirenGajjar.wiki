@@ -62,13 +62,13 @@
 
 ### Home Page
 
-1 Hero Section With Image And Heading
-2 Products Section With Call To Action Redirects To Products Page
-3 Services Section With Call To Action Redirects To Services Page
-4 Resource Section With Call To Action Redirects To Resources Page
-5 #Expert'sAdvice Call To Action Redirects To #AskAnExpert Page
-6 Call To Action To Redirect To Blog Page
-7 Testimonials
+1. Hero Section With Image And Heading
+2. Products Section With Call To Action Redirects To Products Page
+3. Services Section With Call To Action Redirects To Services Page
+4. Resource Section With Call To Action Redirects To Resources Page
+5. #Expert'sAdvice Call To Action Redirects To #AskAnExpert Page
+6. Call To Action To Redirect To Blog Page
+7. Testimonials
 
 ### Products Page
 
