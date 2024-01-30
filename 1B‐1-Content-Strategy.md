@@ -35,6 +35,8 @@
 * Increase Sales and Services: Grow Your Own!
 * Environment Awareness and Variety Promotion: Explore Green!
 * Biodiversity Preservation and Conservation: Preserve Life!
+* #Expert'sAdvice
+* #ShareYourStory!
 
 ## Content outline
 
@@ -60,70 +62,70 @@
 
 ### Home Page
 
-* Hero Section With Image And Heading
-* Products Section With Call To Action Redirects To Products Page
-* Services Section With Call To Action Redirects To Services Page
-* Resource Section With Call To Action Redirects To Resources Page
-* #Expert'sAdvice Call To Action Redirects To #AskAnExpert Page
-* Call To Action To Redirect To Blog Page
-* Testimonials
+1 Hero Section With Image And Heading
+2 Products Section With Call To Action Redirects To Products Page
+3 Services Section With Call To Action Redirects To Services Page
+4 Resource Section With Call To Action Redirects To Resources Page
+5 #Expert'sAdvice Call To Action Redirects To #AskAnExpert Page
+6 Call To Action To Redirect To Blog Page
+7 Testimonials
 
 ### Products Page
 
-* Section For Each Type Of Product Category and Sub-Categories
-* Section Call To Action Redirects To Privacy Policy Page
+1 Section For Each Type Of Product Category and Sub-Categories
+2 Section Call To Action Redirects To Privacy Policy Page
 
 ### Services Page
 
-* Delivery Service
-* Business-to-Business
-* Gift Certificates
-* Customer Support
-* Section Call To Action Redirects To Privacy Policy Pages
+1 Delivery Service
+2 Business-to-Business
+3 Gift Certificates
+4 Customer Support
+5 Section Call To Action Redirects To Privacy Policy Pages
 
 ### Resources Page 
 
-* Section containing Information In the form of images, Videos And Text
-* FAQs
+1 Section containing Information In the form of images, Videos And Text
+2 FAQs
 
 ### #AskAnExpert Page 
 
-* List of Experts
-* Book an Appointment Form
+1 List of Experts
+2 Book an Appointment Form
 
 ### Blog Page
 
-* Articles
-* News
-* Updates
+1 Articles
+2 News
+3 Updates
 
 ### Testimonial Page
 
-* Reviews
-* Testimonials
-* Awards and Achievements
-* Call to Action: #ShareYourStory on Social Media Platforms
-* Feedback Form
+1 Reviews
+2 Testimonials
+3 Awards and Achievements
+4 Call to Action: #ShareYourStory on Social Media Platforms
+5 Feedback Form
 
 ### Know Us Page
 
-* History
-* Team
-* Mission and Vision
+1 History
+2 Team
+3 Mission and Vision
 
 ### Reach Us Page
 
-* Address, Map, Email Address
-* Contact Form
-* Social Media Links
+1 Address, Map, Email Address
+2 Contact Form
+3 Social Media Links
 
 ### Gallery Page
 
-* Images
+1 Images
 
 ### Privacy Policy Page
 
-* Terms of Services
-* Returns
-* Refunds
-* Exchanges
+1 Terms of Services
+2 Returns
+3 Refunds
+4 Exchanges
