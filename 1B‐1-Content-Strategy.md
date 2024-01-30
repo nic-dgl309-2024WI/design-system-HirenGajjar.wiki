@@ -72,60 +72,60 @@
 
 ### Products Page
 
-1 Section For Each Type Of Product Category and Sub-Categories
-2 Section Call To Action Redirects To Privacy Policy Page
+1. Section For Each Type Of Product Category and Sub-Categories
+2. Section Call To Action Redirects To Privacy Policy Page
 
 ### Services Page
 
-1 Delivery Service
-2 Business-to-Business
-3 Gift Certificates
-4 Customer Support
-5 Section Call To Action Redirects To Privacy Policy Pages
+1. Delivery Service
+2. Business-to-Business
+3. Gift Certificates
+4. Customer Support
+5. Section Call To Action Redirects To Privacy Policy Pages
 
 ### Resources Page 
 
-1 Section containing Information In the form of images, Videos And Text
-2 FAQs
+1. Section containing Information In the form of images, Videos And Text
+2. FAQs
 
 ### #AskAnExpert Page 
 
-1 List of Experts
-2 Book an Appointment Form
+1. List of Experts
+2. Book an Appointment Form
 
 ### Blog Page
 
-1 Articles
-2 News
-3 Updates
+1. Articles
+2. News
+3. Updates
 
 ### Testimonial Page
 
-1 Reviews
-2 Testimonials
-3 Awards and Achievements
-4 Call to Action: #ShareYourStory on Social Media Platforms
-5 Feedback Form
+1. Reviews
+2. Testimonials
+3. Awards and Achievements
+4. Call to Action: #ShareYourStory on Social Media Platforms
+5. Feedback Form
 
 ### Know Us Page
 
-1 History
-2 Team
-3 Mission and Vision
+1. History
+2. Team
+3. Mission and Vision
 
 ### Reach Us Page
 
-1 Address, Map, Email Address
-2 Contact Form
-3 Social Media Links
+1. Address, Map, Email Address
+2. Contact Form
+3. Social Media Links
 
 ### Gallery Page
 
-1 Images
+1. Images
 
 ### Privacy Policy Page
 
-1 Terms of Services
-2 Returns
-3 Refunds
-4 Exchanges
+1. Terms of Services
+2. Returns
+3. Refunds
+4. Exchanges
