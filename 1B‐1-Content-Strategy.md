@@ -75,6 +75,10 @@
 1. Section For Each Type Of Product Category and Sub-Categories
 2. Section Call To Action Redirects To Privacy Policy Page
 
+### Product Category Page (Multiple)
+
+1. Product Details
+
 ### Services Page
 
 1. Delivery Service
