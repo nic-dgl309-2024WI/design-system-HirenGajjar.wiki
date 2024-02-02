@@ -99,7 +99,7 @@
 2. News
 3. Updates
 
-### Testimonial Page
+### Feedback Page
 
 1. Reviews
 2. Testimonials
@@ -119,9 +119,6 @@
 2. Contact Form
 3. Social Media Links
 
-### Gallery Page
-
-1. Images
 
 ### Privacy Policy Page
 
