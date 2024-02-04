@@ -41,6 +41,12 @@
 3. Change Testimonial page to Feedback Page
 4. Follow the site map for hierarchical order
 
+### Other suggestions from the instructor:
+
+1. Rename the 'Privacy Policy Page' to 'Policies Page'.
+2. Combine 'Resources Page' and 'Blog Page'.
+3. The '#AskAnExpert Page' can have a drop-down menu for a list of experts to communicate with, which can also be reached through the 'Know Us' page's Team section.
+4. Merge the 'Know Us' page and the 'Review' page.
 
 ## Revisions
 
@@ -51,9 +57,10 @@
 3. Created individual pages for each sub-product category due to the extensive variety of available products.
 4. Rearrange the site map in a completely hierarchical order, with arrows indicating the flow direction.
 5. Added a separate "Privacy Policy Page," accessible through the Services page, Products Page, and footer link, despite not strictly adhering to the three-click rule.
+6. The number of pages has been reduced to 8 (7 Main Pages and Policies Page). The Resources Page and Blog Page have been merged, and all the reviews and testimonials are accessible under the Know Us page.
 
 ## Reflection
 
-<p>A major takeaway from this module is the importance of details and understanding user needs in designing a simple, navigable, and engaging website. The instructions were clear and detailed, with my only confusion being whether to add content not present in the current site. Emphasizing the significance of comprehending user needs and business goals before product development, I believe it's crucial to avoid addressing issues retrospectively, making the process more challenging. Despite the current website being somewhat of a disaster, this project presents a valuable opportunity to apply acquired skills and terminologies from other courses to create a useful website. I am confident in meeting the instructor's requirements and building a product that aligns with industry standards.</p>
+<p>A major takeaway from this module is the importance of details and understanding user needs in designing a simple, navigable, and engaging website. So far, feedback from the instructor has helped me develop a better sense of building the right thought process. The instructions were clear and detailed, with my only confusion being whether to add content not present in the current site. Emphasizing the significance of comprehending user needs and business goals before product development, I believe it's crucial to avoid addressing issues retrospectively, making the process more challenging. Despite the current website being somewhat of a disaster, this project presents a valuable opportunity to apply acquired skills and terminologies from other courses to create a useful website. I am confident in meeting the instructor's requirements and building a product that aligns with industry standards.</p>
 
 <p>So far, I haven't encountered any concerns.</p>
