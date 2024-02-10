@@ -56,7 +56,7 @@
 2. Renamed the "Testimonial Page" to "Feedback Page" and incorporated additional sections such as customer feedback, social media reviews, and a "share your story" section.
 3. Created individual pages for each sub-product category due to the extensive variety of available products.
 4. Rearrange the site map in a completely hierarchical order, with arrows indicating the flow direction.
-5. Added a separate "Privacy Policy Page," accessible through the Services page, Products Page, and footer link, despite not strictly adhering to the three-click rule.
+5. Added a separate "Policies Page," accessible through the Services page, Products Page, and footer link, despite not strictly adhering to the three-click rule.
 6. The number of pages has been reduced to 8 (7 Main Pages and Policies Page). The Resources Page and Blog Page have been merged, and all the reviews and testimonials are accessible under the Know Us page.
 
 ## Reflection
