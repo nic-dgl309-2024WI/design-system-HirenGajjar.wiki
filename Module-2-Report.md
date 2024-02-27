@@ -114,7 +114,7 @@
 
 <p>
 
-Looking back, I realized I had a minor issue with my eyesight that week, so I decided to stick with neutral colors like white backgrounds with black text for better visibility. However, throughout the presentation, I found that most of my work didn't quite meet the minimum requirements mentioned in the instructions. When it came to colors, most of my choices were deemed okay, as I aimed to create a calm and trustworthy brand image. However, I needed to rethink my accent color choice and find a better way to represent color combinations. On my typography page, I faced major issues. I ended up choosing three fonts, all sans serif and almost identical visually. In response, the instructor suggested using only two fonts or replacing 'Roboto' with a different sans serif option. I also struggled to visually represent the use of utility classes on my page, even though I used them consistently in my code. Moving forward, I need to organize these classes better by relocating them to the system.css file. Furthermore, I received feedback to name variables logically, such as starting all typeface-related CSS property variables with "--font", except for font family. Similarly, I need to avoid using identifiers like 'bg' in my background color variable names for clarity. Lastly, I realized I completely missed implementing the Block Element Modifier (BEM) methodology. Neither my class names followed BEM, nor were they consistent. This shows the importance of paying attention to naming conventions for better organization and consistency in coding practices.💡
+Looking back, I realized I had a minor issue with my eyesight that week, so I decided to stick with neutral colors like white backgrounds with black text for better visibility. However, throughout the presentation, I found that most of my work didn't quite meet the minimum requirements mentioned in the instructions. When it came to colors, most of my choices were deemed okay, as I aimed to create a calm and trustworthy brand image. However, I needed to rethink my accent color choice and find a better way to represent color combinations. On my typography page, I faced major issues. I ended up choosing three fonts, all sans serif and almost identical visually. In response, the instructor suggested using only two fonts or replacing 'Roboto' with a different serif option. I also struggled to visually represent the use of utility classes on my page, even though I used them consistently in my code. Moving forward, I need to organize these classes better by relocating them to the system.css file. Furthermore, I received feedback to name variables logically, such as starting all typeface-related CSS property variables with "--font", except for font family. Similarly, I need to avoid using identifiers like 'bg' in my background color variable names for clarity. Lastly, I realized I completely missed implementing the Block Element Modifier (BEM) methodology. Neither my class names followed BEM, nor were they consistent. This shows the importance of paying attention to naming conventions for better organization and consistency in coding practices.💡
 
 </p>
 
@@ -132,7 +132,7 @@ Looking back, I realized I had a minor issue with my eyesight that week, so I de
 * Devised a plan to represent the use of each color and all possible color combinations, along with their respective class names, making it easier for users to understand their usage.
 4. Adjusted the accent color to ensure it meets accessibility standards and is suitable for users. 📌
 5. Moving on to the typography page, I made the following adjustments:📌
-* Choose three different fonts, replacing Roboto with an alternative that provides a clearer visual distinction.
+* Choose three different fonts, replacing 'Roboto' with 'Playfair Display', as an alternative that provides a clearer visual distinction.
 * Addressed the accessibility issue by using Open Sans as the body text.
 * Added examples of font size, font weight, and font family usage, along with their corresponding class names. 
 * Added a dedicated section showcasing each font's use cases and examples of headings with their respective utility classes.
@@ -145,25 +145,25 @@ Looking back, I realized I had a minor issue with my eyesight that week, so I de
 
 ## Reflection📚
 
-### What did you learn? 
+### What did I learn? 
 
 <p>
 During the revision process, I learned how important it is to pay close attention to the details. I realized that meeting the minimum requirements and following design principles are key to making a project successful. I also learned more about choosing colors, picking fonts, and writing code in a way that's easy to understand and use.🔔
 </p>
 
-### What would you do differently?
+### What would I do differently?
 
 <p>
 Looking back, I would have been more careful to make sure my work met all the requirements right from the start. I would have spent more time picking fonts that looked different from each other to avoid confusion. I also would have used a method called BEM to name things consistently in my code. 🔄
 </p>
 
-###  Was anything unclear in the instructions? Did anything really ‘click’ for you in this part of your project? 
+###  Was anything unclear in the instructions? Did anything really 'click' with me in this part of the project? 
 
 <p>
 The instructions were pretty clear, but I realize now that I may have missed some important details. The revision process helped me understand why things like naming conventions are so important. It all makes more sense to me now. 💡
 </p>
 
-### How are you feeling about your project overall? Any concerns?
+### How am I feeling about the project overall? Any concerns?
 
 <p>
 No considerable concerns at this point in time, and I'm feeling energized after consolidating from the reading break and getting back to work.💪
