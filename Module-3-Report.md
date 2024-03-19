@@ -38,10 +38,11 @@
 2. Regarding spelling, the code was standardized to use 'colour', and color-related content was merged into the 'Color Usage' section. Container width was also adjusted.
 3. In typography, the font-weight table was divided into two separate tables for better alignment on desktop screens. BEM and namespacing were implemented.
 
-
-
-
-
-
+### Wireframe
+1. Added a question mark to the "Need an Expert" section for desktop view and adjusted the top padding for each services section in mobile view.
+2. Removed the Home link from navigation.
 
 ## Reflection
+<p>
+During Module 3, I gained clarity on several fundamental concepts. While coding the container page, I learned how to create copyable code blocks within the code. If I were to restart the project, I would have also implemented a fixed position for the container, which would have greatly aided in maintaining spacing throughout. Additionally, drawing wireframes encouraged me to think outside the box, resulting in the emergence of many creative ideas, including the crafting of compelling Call-to-Actions (CTAs). Overall, I'm feeling quite confident and don't have any serious concerns at the moment.
+</p>
