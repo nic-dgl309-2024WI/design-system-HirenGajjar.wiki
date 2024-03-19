@@ -29,8 +29,19 @@
 ### Feedback on wireframes.
 1. Add a question mark to the 'Need an Expert' section header for desktop view.
 2. Adjust spacing for services in mobile view.
-3. Make the logo a link to the Home page; no separate Home link needed.
+3. Make the logo a link to the Home page; no separate Home link is needed.
 
 ## Revisions
+
+### In response to the feedback, I made the following changes to the code and wireframes:
+1. Starting with links, the 'target="_blank"' attribute was removed. The About Me page image width was adjusted to 100%.
+2. Regarding spelling, the code was standardized to use 'colour', and color-related content was merged into the 'Color Usage' section. Container width was also adjusted.
+3. In typography, the font-weight table was divided into two separate tables for better alignment on desktop screens. BEM and namespacing were implemented.
+
+
+
+
+
+
 
 ## Reflection
