@@ -18,8 +18,18 @@
 
 ## Feedback
 
+### The following are a few changes I need to make.
+1. Ensure that pages do not open in new tabs.
+2. On the "About Me" page, ensure that images have a width of 100%.
+3. On the "Colours" page, standardize the size of all color swatches and utilize the Canadian spelling of 'colour'. Additionally, merge colour combinations section into colour usage.
+4. For the "Typography" page, consider breaking down the font-weight table into two side-by-side tables for larger screens. Align class names with columns instead of headers.
+5. Implement Namespacing and BEM methodology throughout all pages.
+6. Ensuring a consistent width for all the pages.
 
-
+### Feedback on wireframes.
+1. Add a question mark to the 'Need an Expert' section header for desktop view.
+2. Adjust spacing for services in mobile view.
+3. Make the logo a link to the Home page; no separate Home link needed.
 
 ## Revisions
 
