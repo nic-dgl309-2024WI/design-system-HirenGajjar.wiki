@@ -19,8 +19,49 @@ Breaking down the quality assurance audit into four major components, I start wi
 4. Brand Consistency
 - From the outset, I aimed to create a calm and trustworthy product. The website maintains consistent branding with fonts, sizes, and colors throughout, except for the "Contact Us" section, which may vary according to user opinion.
 
-
-* In response, I manually tested all social media links, which functioned properly. In the footer, I replaced the copyright text with a paragraph tag for HTML semantic standards. Additionally, I corrected spelling errors in comments and ensured proper HTML semantic structure by wrapping input and button elements with labels inside form tags.
+In response, I manually tested all social media links, which functioned properly. In the footer, I replaced the copyright text with a paragraph tag for HTML semantic standards. Additionally, I corrected spelling errors in comments and ensured proper HTML semantic structure by wrapping input and button elements with labels inside form tags.
 
 ## HTML and CSS code validation
+
+<p>
+
+The quality of the code was determined by HTML and CSS validation through online tools, and here's a summary of the same.
+
+</p>
+
+1. HTML Code
+- Surprisingly, the majority of the code adhered to a high level of HTML semantics, as per performance testing, which we will delve into shortly. However, two types of errors were found by the validator. The first error was the direct use of anchor tags under unordered lists, which breaks HTML semantics. The second error was the use of H4 headers instead of H3.
+
+- ![HTML Validation Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/HTML%20Validation%20Homepage.webp)
+- ![HTML Validation After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/HTML%20Validated%20Homepage.png)
+
+2. CSS Code
+- There were some surprises in the CSS code. The CSS validator flagged errors on certain values of the align-items and flex-direction properties. Moreover, according to the validator, using 'auto' as a value for padding is invalid, resulting in nine errors for utilizing 'auto' as a value for padding utility classes. Additionally, warnings were issued for repetitive use of color values using variables.
+
+To address the CSS errors and warnings, I commented out a few classes. It's worth noting that warnings are ignored at this point in time.
+
+- ![CSS Validation Errors Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20Validator%20style.png)
+- ![CSS Validation Warnings Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20Validator%20Warnings.webp)
+- ![CSS Validation After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20validation%20after.png)
+
+## Performance testing
+
+<p>
+
+Further, the performance testing includes page load speed, mobile responsiveness, and browser compatibility using two online testing tools: Pingdom and PageSpeed.
+
+</p>
+
+1. Page Load Speed
+- According to PageSpeed insights, the site scored 74 on desktop devices but dropped to 71 on mobile screens, with loading times of 3.9 seconds and 4.8 seconds respectively. While both tests scored well on Best Practices (96) and SEO (80), the overall score was affected by performance and accessibility issues.
+
+- One notable issue highlighted by the tool is the recommendation to use WebP and AVIF image formats instead of JPEG or PNG. Additionally, the diagnostics revealed a significant amount of unused CSS rule sets.
+
+- On Pingdom, the site received a high rating of 82, with a load time of only 357 milliseconds. The site performed well on several fronts, including avoiding empty src or href attributes, placing JavaScript at the bottom, reducing the number of DOM elements.
+
+- However, issues were flagged such as the use of H3 tags instead of H4, as discussed in the HTML code validation, and the direct use of anchor tags under unordered lists.
+
+
+
+
 ### Accessibility testing
