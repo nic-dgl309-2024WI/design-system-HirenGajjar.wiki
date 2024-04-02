@@ -61,7 +61,22 @@ Further, the performance testing includes page load speed, mobile responsiveness
 
 - However, issues were flagged such as the use of H3 tags instead of H4, as discussed in the HTML code validation, and the direct use of anchor tags under unordered lists.
 
+2. Mobile Responsiveness
+- PageSpeed insights flagged major issues with mobile responsiveness, including low contrast ratios between background and foreground colors. Additionally, on mobile screens, the hero section's largest contentful element painted within the viewport, indicating a lack of content beyond the header and call-to-action.
 
+3. Browser Compatibility
+- Both tools rated cross-browser compatibility highly, indicating consistent HTML semantics throughout and good responsiveness. However, the desktop view with a map location using an 'iframe' tag lacked a title attribute.
+
+- The point here to note is on both testing tool, site was graded lower for accessibility, specially for mobile devices, althought it imporoved for desktop devices after some semantic changes , on mobile devices it it still graded low.
+
+To address these issues, I took the following steps: I utilized H3 tags where necessary, wrapped input and button elements with labels inside form tags, changed image formats to WebP, and added a title attribute to the 'iframe' tag.
+
+- ![PageSpeed Insight Mobile Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Mobile%20Before.jpg)
+- ![PageSpeed Insight Desktop Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Desk%20Before%20.jpg)
+- ![PageSpeed Insight Mobile After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Mob%20After%20.jpg)
+- ![PageSpeed Desktop After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Desk%20After%20.jpg)
+- ![PingDom Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Pingdom%20Before.png)
+- ![PingDom After](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Pingdom%20After.jpg)
 
 
 ### Accessibility testing
