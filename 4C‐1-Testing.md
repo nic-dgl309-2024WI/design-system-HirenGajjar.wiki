@@ -33,9 +33,11 @@ The quality of the code was determined by HTML and CSS validation through online
 - Surprisingly, the majority of the code adhered to a high level of HTML semantics, as per performance testing, which we will delve into shortly. However, two types of errors were found by the validator. The first error was the direct use of anchor tags under unordered lists, which breaks HTML semantics. The second error was the use of H4 headers instead of H3.
 
 - HTML Validation Before
-- ![HTML Validation Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/HTML%20Validation%20Homepage.webp)
+
+![HTML Validation Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/HTML%20Validation%20Homepage.webp)
 - HTML Validation After
-- ![HTML Validation After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/HTML%20Validated%20Homepage.png)
+
+![HTML Validation After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/HTML%20Validated%20Homepage.png)
 
 2. CSS Code
 - There were some surprises in the CSS code. The CSS validator flagged errors on certain values of the align-items and flex-direction properties. Moreover, according to the validator, using 'auto' as a value for padding is invalid, resulting in nine errors for utilizing 'auto' as a value for padding utility classes. Additionally, warnings were issued for repetitive use of color values using variables.
@@ -43,10 +45,12 @@ The quality of the code was determined by HTML and CSS validation through online
 To address the CSS errors and warnings, I commented out a few classes. It's worth noting that warnings are ignored at this point in time.
 
 - CSS Validation Before
-- ![CSS Validation Errors Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20Validator%20style.png)
-- ![CSS Validation Warnings Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20Validator%20Warnings.webp)
+
+![CSS Validation Errors Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20Validator%20style.png)
+![CSS Validation Warnings Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20Validator%20Warnings.webp)
 - CSS Validation After
-- ![CSS Validation After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20validation%20after.png)
+
+![CSS Validation After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/CSS%20validation%20after.png)
 
 ## Performance testing
 
@@ -76,17 +80,37 @@ Further, the performance testing includes page load speed, mobile responsiveness
 To address these issues, I took the following steps: I utilized H3 tags where necessary, wrapped input and button elements with labels inside form tags, changed image formats to WebP, and added a title attribute to the 'iframe' tag.
 
 - PageSpeed Insight Mobile Before
-- ![PageSpeed Insight Mobile Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Mobile%20Before.jpg)
+
+![PageSpeed Insight Mobile Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Mobile%20Before.jpg)
 - PageSpeed Insight Desktop Before
-- ![PageSpeed Insight Desktop Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Desk%20Before%20.jpg)
+
+![PageSpeed Insight Desktop Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Desk%20Before%20.jpg)
 - PageSpeed Insight Mobile After
-- ![PageSpeed Insight Mobile After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Mob%20After%20.jpg)
+
+![PageSpeed Insight Mobile After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Mob%20After%20.jpg)
 - PageSpeed Insight Desktop After
-- ![PageSpeed Desktop After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Desk%20After%20.jpg)
+
+![PageSpeed Desktop After ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/PageSpeed%20Desk%20After%20.jpg)
 - PingDom Before
-- ![PingDom Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Pingdom%20Before.png)
+
+![PingDom Before ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Pingdom%20Before.png)
 - PingDom After
-- ![PingDom After](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Pingdom%20After.jpg)
+
+![PingDom After](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Pingdom%20After.jpg)
 
 
 ### Accessibility testing
+
+- Lastly, in the accessibility testing conducted with the web accessibility evolution tool, six errors were identified, mainly revolving around missing labels (four instances), missing form tags (two instances), and missing HTML semantics. Apart from these issues, everything else appeared to be in good order.
+
+Addressing these issues was straightforward; I simply added the necessary labels and form tags where needed.
+
+- WebAim Before
+
+![WebAim Before](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/WebAim%20Before.jpg)
+- WebAim Intermediate
+
+![WebAim Intermediate ](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/Accessibility%20testing%20before.png)
+- WebAim After
+
+![WebAim After](https://github.com/nic-dgl309-2024WI/design-system-HirenGajjar/blob/main/images/WebAim%20After.jpg)
