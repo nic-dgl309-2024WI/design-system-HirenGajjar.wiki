@@ -8,7 +8,7 @@ Breaking down the quality assurance audit into four major components, I start wi
 </p>
 
 1. Navigation Testing:
-- Ensuring all links and buttons function properly is crucial. However, during testing, we noticed an issue with the copyright text in the footer behaving like a link instead of plain text. Additionally, social media links required manual testing due to restrictions from the robots.txt file.
+- Ensuring all links and buttons function properly is crucial. However, during testing, I noticed an issue with the copyright text in the footer behaving like a link instead of plain text. Additionally, social media links required manual testing due to restrictions from the robots.txt file on W3 validator.
 
 2. Functionality Testing
 - The site lacked HTML semantic structure as the email input and button were not enclosed within a form tag and lacked labels, failing to meet functionality standards. However, there were no issues with hover states or modals.
@@ -30,7 +30,7 @@ The quality of the code was determined by HTML and CSS validation through online
 </p>
 
 1. HTML Code
-- Surprisingly, the majority of the code adhered to a high level of HTML semantics, as per performance testing, which we will delve into shortly. However, two types of errors were found by the validator. The first error was the direct use of anchor tags under unordered lists, which breaks HTML semantics. The second error was the use of H4 headers instead of H3.
+- Surprisingly, the majority of the code adhered to a high level of HTML semantics, as per performance testing, which will delve into shortly. However, two types of errors were found by the validator. The first error was the direct use of anchor tags under unordered lists, which breaks HTML semantics. The second error was the use of H4 headers instead of H3.
 
 - HTML Validation Before
 
