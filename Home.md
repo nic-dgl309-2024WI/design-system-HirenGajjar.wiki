@@ -2,7 +2,8 @@
 <p>
 Greetings, designers and developers! Welcome to the Outback Nursery Design System, your comprehensive toolkit for crafting digital and graphic design products that encapsulate the essence of Outback Nursery's natural beauty and charm. Whether you're embarking on the creation of a website, app, or marketing materials for the nursery, this design system is your go-to resource for seamless integration and effective, consistent results.
 </p>
-## What's Inside:
+
+##  What's Inside:
 
 ###  Documentation Website
 
