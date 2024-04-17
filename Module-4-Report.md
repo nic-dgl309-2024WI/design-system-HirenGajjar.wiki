@@ -93,7 +93,8 @@ Throughout the project, instructions were clear, facilitating a smooth workflow.
 
 In conclusion, I feel both pleased and confident in showcasing my skills and work. There are no major concerns to report.
 </p>
-_Accessibility is a right, not a privilege._ ~ Haben Girma
+
+"Accessibility is a right, not a privilege." ~ Haben Girma
 
 ## Bonus Revisions
 <p>Initially, the HTML structure was less semantic, causing issues in HTML validation. To rectify this, changes were made across multiple pages of the design system to adhere to semantic HTML standards. Fortunately, no major issues were found in the Outback Nursery home page after these updates.</p>
