@@ -4,7 +4,7 @@
 
 ### Week 11: Insights and Inspiration
 
-#### The week commenced with an unexpected visit from industry expert and former NIC instructor, Daniel Insley. His engaging session provided valuable insights:
+#### The week commenced with a surprise visit from industry expert and former NIC instructor, Daniel Insley. His engaging session provided valuable insights:
 
 1. A comprehensive overview of the industry from an employer's standpoint.
 2. Understanding the dynamics of early-stage startups.
