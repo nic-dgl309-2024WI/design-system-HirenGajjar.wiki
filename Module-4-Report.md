@@ -87,14 +87,14 @@
 
 <p>The past twelve weeks have been filled with invaluable learning experiences. As emphasized in previous reports, attention to detail holds immense significance. This period of work has ignited within me a passion not only for designing digital products but also for meticulously considering even the smallest details, particularly in terms of accessibility.
 
-As Steve Ballmer once quoted, "Good design is accessible design." For me, accessibility is no longer just a feature but a "must-have" mindset. In future projects, I am committed to fully embracing HTML semantics, along with adhering to namespace and BEM practices in CSS.
+As Steve Ballmer once quoted, *"Good design is accessible design."* For me, accessibility is no longer just a feature but a "must-have" mindset. In future projects, I am committed to fully embracing HTML semantics, along with adhering to namespace and BEM practices in CSS.
 
 Throughout the project, instructions were clear, facilitating a smooth workflow. Numerous insights clicked into place during the completion of tasks, such as the importance of feedback in gaining different perspectives and honing problem-solving skills.
 
 In conclusion, I feel both pleased and confident in showcasing my skills and work. There are no major concerns to report.
 </p>
 
-"Accessibility is a right, not a privilege." ~ Haben Girma
+*"Accessibility is a right, not a privilege."* ~ Haben Girma
 
 ## Bonus Revisions
 <p>Initially, the HTML structure was less semantic, causing issues in HTML validation. To rectify this, changes were made across multiple pages of the design system to adhere to semantic HTML standards. Fortunately, no major issues were found in the Outback Nursery home page after these updates.</p>
